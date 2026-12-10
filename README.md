@@ -107,7 +107,7 @@ Raspberry Pi Picoと土壌湿度センサーを使用した自動水やり装置
 <img width="742" height="612" alt="自動水やり装置 drawio (1)" src="https://github.com/user-attachments/assets/8d1c46b6-ea65-47dd-b8eb-1098b98248e1" />
         
 ## 使用ライブラリ
-本プロジェクトでは、以下のオープンソースライブラリを使用しています。
+本作品では、以下のオープンソースライブラリを使用しています。
 
 pico-ssd1306<br>
 Author: daschr<br>
