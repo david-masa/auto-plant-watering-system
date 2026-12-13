@@ -23,7 +23,7 @@
 #define TEMP_PUMP_TIME_MS 1000   // ポンプ動作時間 1秒
 
 // 測定間隔 6時間 = 6 × 60 × 60秒
-#define CHECK_INTERVAL_MS (6ULL * 60ULL * 60ULL * 1000ULL)  // 6時間をミリ秒に変換
+#define CHECK_INTERVAL_MS (6ULL * 60ULL * 60ULL * 1000ULL)  // 6時間をミリ秒に変換, ULL(unsigned long long)
 
 uint64_t ms_counter = 0;  // 経過ミリ秒数をカウントする変数、初期値は０に設定
 
