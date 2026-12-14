@@ -38,7 +38,7 @@ void pump_off(void){
 
 int main()                          // main関数の開始
 {
-    stdio_init_all();
+    stdio_init_all();           //PicoSDKの標準入出力を初期化
 
     //左ボタン (GP16) の初期化
     gpio_init(BUTTON_LEFT);     //GPIOの初期化
