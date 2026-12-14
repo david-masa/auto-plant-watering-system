@@ -66,6 +66,10 @@ int main()                          // main関数の開始
     gpio_init(RELAY_PIN);           // GPIOの初期化
     gpio_set_dir(RELAY_PIN, GPIO_OUT);  // 出力に設定
 
+    gpio_init(25);
+    gpio_set_dir(25, GPIO_OUT);
+    gpio_put(25, 1); //確認テスト
+
     // 起動時は必ずポンプOFF
     pump_off();
 
