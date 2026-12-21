@@ -114,5 +114,3 @@ Author: daschr<br>
 Repository: https://github.com/daschr/pico-ssd1306<br>
 License: MIT License<br>
 SSD1306 OLEDディスプレイの制御に使用しています。<br>
-
-
